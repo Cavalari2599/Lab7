@@ -1,0 +1,173 @@
+{
+  "title": "Dragon Ball",
+  "phases": [
+    {
+      "id": "saiyan",
+      "label": "SAGA 01",
+      "name": "Saga Saiyan",
+      "color": "#f97316",
+      "topics": [
+        {
+          "id": "goku",
+          "icon": "🔥",
+          "name": "Goku",
+          "shortName": "GOKU",
+          "desc": "Guerrero Saiyan criado en la Tierra. Protector del universo.",
+          "mainVideo": {
+            "url": "https://www.youtube.com/embed/3PsAlhHFZSU",
+            "duration": "10min",
+            "title": "Goku vs Vegeta"
+          },
+          "highlights": [
+            {
+              "time": "0:10",
+              "title": "Kaioken x4",
+              "desc": "Goku aumenta su poder drásticamente"
+            },
+            {
+              "time": "1:20",
+              "title": "Genkidama",
+              "desc": "Ataque con energía del universo"
+            },
+            {
+              "time": "2:40",
+              "title": "Resistencia Saiyan",
+              "desc": "Nunca se rinde"
+            }
+          ],
+          "chapters": [
+            {
+              "id": "cap-goku-1",
+              "number": "CAP 01",
+              "title": "Inicio del combate",
+              "duration": "3min",
+              "video": "https://www.youtube.com/embed/3PsAlhHFZSU",
+              "highlights": ["0:10 Kaioken", "1:20 Genkidama"]
+            },
+            {
+              "id": "cap-goku-2",
+              "number": "CAP 02",
+              "title": "Final épico",
+              "duration": "4min",
+              "video": "https://www.youtube.com/embed/3PsAlhHFZSU",
+              "highlights": ["2:40 Resistencia", "3:10 Golpe final"]
+            }
+          ]
+        },
+        {
+          "id": "vegeta",
+          "icon": "⚡",
+          "name": "Vegeta",
+          "shortName": "VEG",
+          "desc": "Príncipe de los Saiyans. Orgullo y poder puro.",
+          "mainVideo": {
+            "url": "https://www.youtube.com/embed/3PsAlhHFZSU",
+            "duration": "8min",
+            "title": "Vegeta vs Goku"
+          },
+          "highlights": [
+            {
+              "time": "0:30",
+              "title": "Galick Gun",
+              "desc": "Ataque característico de Vegeta"
+            },
+            {
+              "time": "1:50",
+              "title": "Orgullo Saiyan",
+              "desc": "Nunca se rinde"
+            }
+          ],
+          "chapters": []
+        }
+      ]
+    },
+
+    {
+      "id": "namek",
+      "label": "SAGA 02",
+      "name": "Saga Namek",
+      "color": "#22c55e",
+      "topics": [
+        {
+          "id": "freezer",
+          "icon": "❄",
+          "name": "Freezer",
+          "shortName": "FRZ",
+          "desc": "El emperador del universo. Cruel y poderoso.",
+          "mainVideo": {
+            "url": "https://www.youtube.com/embed/3PsAlhHFZSU",
+            "duration": "12min",
+            "title": "Freezer vs Goku"
+          },
+          "highlights": [
+            {
+              "time": "0:20",
+              "title": "Primera forma",
+              "desc": "Inicio del combate"
+            },
+            {
+              "time": "2:10",
+              "title": "Forma final",
+              "desc": "Poder máximo"
+            }
+          ],
+          "chapters": []
+        },
+        {
+          "id": "goku_ssj",
+          "icon": "✨",
+          "name": "Goku SSJ",
+          "shortName": "SSJ",
+          "desc": "Primera transformación Super Saiyan.",
+          "mainVideo": {
+            "url": "https://www.youtube.com/embed/3PsAlhHFZSU",
+            "duration": "6min",
+            "title": "Transformación SSJ"
+          },
+          "highlights": [
+            {
+              "time": "0:40",
+              "title": "Transformación",
+              "desc": "Cabello dorado aparece"
+            }
+          ],
+          "chapters": []
+        }
+      ]
+    },
+
+    {
+      "id": "cell",
+      "label": "SAGA 03",
+      "name": "Saga Cell",
+      "color": "#a855f7",
+      "topics": [
+        {
+          "id": "gohan",
+          "icon": "💥",
+          "name": "Gohan",
+          "shortName": "GOHAN",
+          "desc": "Hijo de Goku. Poder oculto impresionante.",
+          "mainVideo": {
+            "url": "https://www.youtube.com/embed/3PsAlhHFZSU",
+            "duration": "9min",
+            "title": "Gohan vs Cell"
+          },
+          "highlights": [
+            {
+              "time": "1:00",
+              "title": "SSJ2",
+              "desc": "Transformación definitiva"
+            },
+            {
+              "time": "2:30",
+              "title": "Kamehameha final",
+              "desc": "Ataque final"
+            }
+          ],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}
