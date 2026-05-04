@@ -1,0 +1,134 @@
+:root {
+  --bg-base:#070710;
+  --bg-panel:#0d0d1a;
+  --bg-card:#12121f;
+  --bg-hover:#1a1a2e;
+  --border:#1e1e35;
+
+  --indigo:#6366f1;
+  --pink:#ec4899;
+
+  --text-primary:#e2e8f0;
+  --text-secondary:#94a3b8;
+  --text-muted:#475569;
+
+  --font-mono:'Share Tech Mono';
+  --font-ui:'Rajdhani';
+  --font-display:'Exo 2';
+}
+
+body{
+  margin:0;
+  display:flex;
+  height:100vh;
+  background:var(--bg-base);
+  color:var(--text-primary);
+  font-family:var(--font-ui);
+}
+
+/* SIDEBAR */
+#sidebar{
+  width:320px;
+  background:var(--bg-panel);
+  border-right:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+}
+
+.sidebar-header{
+  padding:20px;
+  border-bottom:1px solid var(--border);
+}
+
+.course-label{
+  font-family:var(--font-mono);
+  font-size:10px;
+  color:var(--pink);
+  letter-spacing:2px;
+}
+
+.course-title{
+  font-family:var(--font-display);
+  font-size:18px;
+  font-weight:900;
+}
+
+.course-title span{
+  color:var(--indigo);
+}
+
+#skill-tree-container{
+  padding:10px;
+  overflow-y:auto;
+}
+
+/* MAIN */
+#main{
+  flex:1;
+  overflow:auto;
+}
+
+#welcome{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.welcome-logo{
+  font-size:60px;
+  font-weight:900;
+  background:linear-gradient(135deg,var(--indigo),var(--pink));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* CUBES */
+.topic-cube{
+  width:70px;
+  height:70px;
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.topic-cube:hover{
+  transform:scale(1.08);
+  border-color:var(--indigo);
+}
+
+/* CONTENT */
+#content-view{
+  padding:30px;
+  max-width:900px;
+  margin:auto;
+}
+
+.video-wrapper{
+  position:relative;
+  padding-bottom:56%;
+}
+
+.video-wrapper iframe{
+  position:absolute;
+  width:100%;
+  height:100%;
+}
+
+.highlight{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  padding:10px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+.highlight:hover{
+  border-color:var(--pink);
+}
